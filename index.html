@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Market Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>📈 Stock Market Dashboard</h1>
+    <div class="search-box">
+      <input type="text" id="symbol" placeholder="Enter crypto id (bitcoin, ethereum)" />
+      <button onclick="getPrice()">Search</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card" id="result-card" style="display:none;">
+      <h2 id="stock-name"></h2>
+      <p id="stock-price"></p>
+      <p id="last-updated"></p>
+    </div>
+
+    <p class="error" id="error"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
